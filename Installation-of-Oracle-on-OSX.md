@@ -1,4 +1,4 @@
-# Instant Client
+## Instant Client
 1. Download appropriate version from Oracle and unzip. [link](http://www.oracle.com/technetwork/topics/intel-macsoft-096467.html)
 2. ```    
     mkdir -p /usr/local/Oracle/product/instantclient/11.2.0.4.0/bin  
@@ -39,3 +39,7 @@
     echo "source /usr/local/share/instantclient/instantclient.sh" >> ~/.zhrc
 
 Based on this [post](http://www.oraclemusings.com/?p=262)
+
+## Database
+
+For database installation we recommend to use some of docker's image available.
