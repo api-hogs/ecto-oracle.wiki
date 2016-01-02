@@ -43,3 +43,19 @@ Based on this [post](http://www.oraclemusings.com/?p=262)
 ## Database
 
 For database installation we recommend to use some of docker's image available.
+
+## Driver dependencies
+
+1. Download Oracle SDK [link](http://www.oracle.com/technetwork/topics/intel-macsoft-096467.html)
+2. move `sdk` to $ORACLE_HOME
+
+3. ```
+       echo "export OCI_LIB_DIR=$ORACLE_HOME/lib
+          export OCI_INC_DIR=$ORACLE_HOME/sdk/include" >> /usr/local/share/instantclient/instantclient.sh 
+
+4. `cd $ORACLE_HOME/lib`
+5. `ln -s {libclntsh.dylib.11.1,libnnz11.dylib,libociei.dylib} /usr/local/lib`
+
+6. ```
+     echo "export INSTANT_CLIENT_LIB_PATH=$ORACLE_HOME/lib
+           export INSTANT_CLIENT_INCLUDE_PATH=$ORACLE_HOME/sdk/include" >> ~/.zshrc 
