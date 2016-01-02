@@ -59,3 +59,12 @@ For database installation we recommend to use some of docker's image available.
 6. ```
      echo "export INSTANT_CLIENT_LIB_PATH=$ORACLE_HOME/lib
            export INSTANT_CLIENT_INCLUDE_PATH=$ORACLE_HOME/sdk/include" >> ~/.zshrc 
+
+### Compile issues:
+Check your .zshrc:
+```
+export INSTANT_CLIENT_LIB_PATH=/usr/local/Oracle/product/instantclient/11.2.0.4.0/lib
+export INSTANT_CLIENT_INCLUDE_PATH=/usr/local/Oracle/product/instantclient/11.2.0.4.0/sdk/include
+export OCI_INCLUDE_DIR=/usr/local/Oracle/product/instantclient/11.2.0.4.0/sdk/include
+export ERL_INTERFACE_DIR=/usr/local/lib/erlang/lib/erl_interface-3.8
+```
