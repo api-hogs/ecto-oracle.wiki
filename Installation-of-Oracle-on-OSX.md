@@ -68,3 +68,7 @@ export INSTANT_CLIENT_INCLUDE_PATH=/usr/local/Oracle/product/instantclient/11.2.
 export OCI_INCLUDE_DIR=/usr/local/Oracle/product/instantclient/11.2.0.4.0/sdk/include
 export ERL_INTERFACE_DIR=/usr/local/lib/erlang/lib/erl_interface-3.8
 ```
+*`brew install libevent`
+*`cd usr/local/Oracle/product/instantclient/11.2.0.4.0/lib/`
+* `ln -s libocci.dylib.11.1  libocci.dylib`
+* `ln -s libclntsh.dylib.11.1 libclntsh.dylib`
